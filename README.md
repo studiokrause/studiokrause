@@ -1,0 +1,36 @@
+![studiokrause – open-source tools for live video production](images/profile-banner.jpg)
+
+I build free tools for live video production: multichannel recording, replay, NDI and OBS Studio add-ons.
+
+## ISO Recorder
+
+Multichannel ISO recorder and signal gateway for Windows. Up to 16 sources (SDI/HDMI, NDI, SRT, RTSP, WHEP, cameras,
+screen and window capture), each recorded to its own file, with growing MP4/MOV, recording to two locations and control
+by keyboard, MIDI, OSC and Bitfocus Companion.
+
+[![ISO Recorder](https://raw.githubusercontent.com/studiokrause/iso-recorder/HEAD/docs/screenshot.png)](https://github.com/studiokrause/iso-recorder)
+
+**[Download](https://github.com/studiokrause/iso-recorder/releases/latest)** · [Repository](https://github.com/studiokrause/iso-recorder) · [User guide](https://github.com/studiokrause/iso-recorder/blob/HEAD/docs/User-Guide.md)
+
+## ISO GrowingPlayer
+
+Replay player for recordings that are still being written. Mark highlights into a playlist, play them in slow motion and
+send both players to NDI.
+
+[![ISO GrowingPlayer](https://raw.githubusercontent.com/studiokrause/iso-growingplayer/HEAD/docs/screenshot.png)](https://github.com/studiokrause/iso-growingplayer)
+
+**[Download](https://github.com/studiokrause/iso-growingplayer/releases/latest)** · [Repository](https://github.com/studiokrause/iso-growingplayer) · [User guide](https://github.com/studiokrause/iso-growingplayer/blob/HEAD/docs/User-Guide.md)
+
+## More tools
+
+| Project | What it does |
+|---|---|
+| [SceneWall](https://github.com/studiokrause/SceneWall) | Dockable vMix-style multiview panel for OBS Studio with live scene thumbnails |
+| [NDI viewer for Android](https://github.com/studiokrause/ndi-viewer-android) | Minimal standalone NDI receiver |
+| [OBS controls and transitions panels](https://github.com/studiokrause/obs-controls-and-transitions-panel) | Horizontal versions of the OBS Controls, Scene Transitions and Studio Mode panels |
+| [Downstream Keyer with thumbnails](https://github.com/studiokrause/obs-dsk-with-thumbnails) | Fork of Exeldro's Downstream Keyer with a thumbnail view and tally borders |
+| [OBS lower thirds](https://github.com/studiokrause/obs-lower-thirds) | Lower thirds on the fly, free |
+
+Bug reports and ideas are welcome in the Issues tab of each project.
+
+<sub>NDI® is a registered trademark of Vizrt NDI AB.</sub>
