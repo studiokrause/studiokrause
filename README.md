@@ -2,6 +2,22 @@
 
 I build free tools for live video production: multichannel recording, replay, NDI and OBS Studio add-ons.
 
+## SceneWall
+
+OBS Studio plugin: every scene as a live thumbnail, switched with one click, grouped in colored tabs.
+
+[![SceneWall](https://raw.githubusercontent.com/studiokrause/SceneWall/HEAD/scenewall_screenshot.png)](https://github.com/studiokrause/SceneWall)
+
+**[Download](https://github.com/studiokrause/SceneWall/releases/latest)** · [Repository](https://github.com/studiokrause/SceneWall)
+
+## NDI Monitor for Android
+
+Free NDI® and NDI HX monitor for your phone: automatic discovery, audio, false color. No ads, no telemetry.
+
+[![NDI Monitor](https://raw.githubusercontent.com/studiokrause/ndi-viewer-android/HEAD/docs/screen-02.jpg)](https://github.com/studiokrause/ndi-viewer-android)
+
+**[Download APK](https://github.com/studiokrause/ndi-viewer-android/releases/latest)** · [Website](https://ndimonitor.krause.media.pl) · [Repository](https://github.com/studiokrause/ndi-viewer-android)
+
 ## ISO Recorder
 
 Multichannel ISO recorder and signal gateway for Windows. Up to 16 sources (SDI/HDMI, NDI, SRT, RTSP, WHEP, cameras,
@@ -25,8 +41,6 @@ send both players to NDI.
 
 | Project | What it does |
 |---|---|
-| [SceneWall](https://github.com/studiokrause/SceneWall) | Dockable vMix-style multiview panel for OBS Studio with live scene thumbnails |
-| [NDI viewer for Android](https://github.com/studiokrause/ndi-viewer-android) | Minimal standalone NDI receiver |
 | [OBS controls and transitions panels](https://github.com/studiokrause/obs-controls-and-transitions-panel) | Horizontal versions of the OBS Controls, Scene Transitions and Studio Mode panels |
 | [Downstream Keyer with thumbnails](https://github.com/studiokrause/obs-dsk-with-thumbnails) | Fork of Exeldro's Downstream Keyer with a thumbnail view and tally borders |
 | [OBS lower thirds](https://github.com/studiokrause/obs-lower-thirds) | Lower thirds on the fly, free |
