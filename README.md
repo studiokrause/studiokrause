@@ -33,7 +33,7 @@ send both players to NDI.
 
 Free NDI® and NDI HX monitor for your phone: automatic discovery, audio, false color. No ads, no telemetry.
 
-[![NDI Monitor](https://raw.githubusercontent.com/studiokrause/ndi-viewer-android/HEAD/docs/screen-02.jpg)](https://github.com/studiokrause/ndi-viewer-android)
+[![NDI Monitor](https://raw.githubusercontent.com/studiokrause/ndi-viewer-android/HEAD/docs/ndi-socialmedia.jpg)](https://github.com/studiokrause/ndi-viewer-android)
 
 **[Download APK](https://github.com/studiokrause/ndi-viewer-android/releases/latest)** · [Website](https://ndimonitor.krause.media.pl) · [Repository](https://github.com/studiokrause/ndi-viewer-android)
 
