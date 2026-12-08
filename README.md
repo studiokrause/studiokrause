@@ -41,8 +41,8 @@ Free NDI® and NDI HX monitor for your phone: automatic discovery, audio, false 
 
 | Project | What it does |
 |---|---|
-| [OBS controls and transitions panels](https://github.com/studiokrause/obs-controls-and-transitions-panel) | Horizontal versions of the OBS Controls, Scene Transitions and Studio Mode panels |
 | [Downstream Keyer with thumbnails](https://github.com/studiokrause/obs-dsk-with-thumbnails) | Fork of Exeldro's Downstream Keyer with a thumbnail view and tally borders |
+| [OBS controls and transitions panels](https://github.com/studiokrause/obs-controls-and-transitions-panel) | Horizontal versions of the OBS Controls, Scene Transitions and Studio Mode panels |
 
 Bug reports and ideas are welcome in the Issues tab of each project.
 
