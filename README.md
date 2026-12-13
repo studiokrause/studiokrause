@@ -41,6 +41,7 @@ Free NDI® and NDI HX monitor for your phone: automatic discovery, audio, false 
 
 | Project | What it does |
 |---|---|
+| [WallPlayer](https://github.com/studiokrause/wallplayer) | Video player for projectors on Windows: full screen loop, keystone, a control panel on the second screen. One player to rule all screens |
 | [Downstream Keyer with thumbnails](https://github.com/studiokrause/obs-dsk-with-thumbnails) | Fork of Exeldro's Downstream Keyer with a thumbnail view and tally borders |
 | [OBS controls and transitions panels](https://github.com/studiokrause/obs-controls-and-transitions-panel) | Horizontal versions of the OBS Controls, Scene Transitions and Studio Mode panels |
 
